@@ -48,9 +48,9 @@ CONTENT.projects = {
     {
       image:    "images/work-contract.svg",
       imageAlt: "Covenza: organization role hierarchy feeding a signed contract",
-      tag:      "Go · Next.js · PostgreSQL",
+      tag:      "Go · Next.js · PostgreSQL · Observability",
       title:    "Covenza",
-      desc:     "A multi-tenant contract-lifecycle platform where each organization shapes its own role hierarchy. The Go API has a permission-based RBAC engine and JWT refresh rotation. A durable Postgres-backed job queue is woken by commit notifications, Redis holds cluster-wide state, and ClamAV scans every upload. The front end is Next.js 15, all behind nginx on Docker Compose.",
+      desc:     "A multi-tenant contract-lifecycle platform where each organization shapes its own role hierarchy. The Go API has a permission-based RBAC engine and JWT refresh rotation, with Keycloak handling OIDC sign-in. A durable Postgres-backed job queue is woken by commit notifications, Redis holds cluster-wide state, and ClamAV scans every upload. The front end is Next.js 16, all behind nginx on Docker Compose. It carries a full observability stack: OpenTelemetry through Grafana Alloy into Prometheus, Loki, Jaeger and Pyroscope, with the Grafana dashboards generated as committed JSON and checked in CI.",
       link:     null,
       note:     "Private repo · walkthrough on request",
     },
