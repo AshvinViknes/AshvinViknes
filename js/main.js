@@ -21,6 +21,8 @@ const LOGO_NAMES = {
   helm: 'Helm', 'terraform-icon': 'Terraform', docker: 'Docker', nginx: 'nginx', aws: 'AWS',
   'github-actions': 'GitHub Actions', 'argo-icon': 'Argo CD', influxdb: 'InfluxDB', 'mongodb-icon': 'MongoDB',
   postgres: 'PostgreSQL', redis: 'Redis', ieee: 'IEEE', prometheus: 'Prometheus', grafana: 'Grafana', kafka: 'Kafka',
+  opentelemetry: 'OpenTelemetry', loki: 'Grafana Loki', jaeger: 'Jaeger', keycloak: 'Keycloak',
+  'nextjs-icon': 'Next.js', playwright: 'Playwright',
 };
 const WIDE_LOGOS = ['go', 'ieee'];
 function logo(id, asButton) {

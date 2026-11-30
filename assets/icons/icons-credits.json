@@ -108,6 +108,18 @@
     "markUrl": "https://www.influxdata.com/"
   },
   {
+    "file": "jaeger.svg",
+    "icon": "devicon:jaegertracing",
+    "name": "Jaeger",
+    "kind": "colour",
+    "source": "devicons/devicon",
+    "author": "konpa and Devicon contributors",
+    "licence": "MIT",
+    "url": "https://github.com/devicons/devicon",
+    "trademark": true,
+    "markUrl": "https://www.jaegertracing.io/"
+  },
+  {
     "file": "java.svg",
     "icon": "logos:java",
     "name": "Java",
@@ -132,6 +144,18 @@
     "markUrl": "https://kafka.apache.org/"
   },
   {
+    "file": "keycloak.svg",
+    "icon": "devicon:keycloak",
+    "name": "Keycloak",
+    "kind": "colour",
+    "source": "devicons/devicon",
+    "author": "konpa and Devicon contributors",
+    "licence": "MIT",
+    "url": "https://github.com/devicons/devicon",
+    "trademark": true,
+    "markUrl": "https://www.keycloak.org/"
+  },
+  {
     "file": "kotlin.svg",
     "icon": "logos:kotlin-icon",
     "name": "Kotlin",
@@ -154,6 +178,18 @@
     "url": "https://github.com/gilbarbara/logos",
     "trademark": true,
     "markUrl": "https://kubernetes.io/"
+  },
+  {
+    "file": "loki.svg",
+    "icon": "devicon:grafanaloki",
+    "name": "Grafana Loki",
+    "kind": "colour",
+    "source": "devicons/devicon",
+    "author": "konpa and Devicon contributors",
+    "licence": "MIT",
+    "url": "https://github.com/devicons/devicon",
+    "trademark": true,
+    "markUrl": "https://grafana.com/oss/loki/"
   },
   {
     "file": "mongodb-icon.svg",
@@ -190,6 +226,30 @@
     "url": "https://github.com/gilbarbara/logos",
     "trademark": true,
     "markUrl": "https://www.nginx.com/"
+  },
+  {
+    "file": "opentelemetry.svg",
+    "icon": "logos:opentelemetry-icon",
+    "name": "OpenTelemetry",
+    "kind": "colour",
+    "source": "gilbarbara/logos@d6960edc1b7309d392c76e40d3a320df7f9ff85c",
+    "author": "Gil Barbara",
+    "licence": "CC0-1.0",
+    "url": "https://github.com/gilbarbara/logos",
+    "trademark": true,
+    "markUrl": "https://opentelemetry.io/"
+  },
+  {
+    "file": "playwright.svg",
+    "icon": "logos:playwright",
+    "name": "Playwright",
+    "kind": "colour",
+    "source": "gilbarbara/logos@d6960edc1b7309d392c76e40d3a320df7f9ff85c",
+    "author": "Gil Barbara",
+    "licence": "CC0-1.0",
+    "url": "https://github.com/gilbarbara/logos",
+    "trademark": true,
+    "markUrl": "https://playwright.dev/"
   },
   {
     "file": "postgres.svg",
