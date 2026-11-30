@@ -9,7 +9,7 @@ window.CONTENT = {};
 CONTENT.meta = {
   name:        "Ashvinviknes Saravanaperumal",
   title:       "Ashvinviknes Saravanaperumal · Software Engineer",
-  description: "Portfolio of Ashvinviknes Saravanaperumal, a backend engineer in Dresden. I work with Go, Kubernetes, Python ML and distributed systems, and I've built software for telco, EV charging and battery diagnostics. Right now I'm writing my MSc Nanoelectronic Systems thesis at TU Dresden on reproducible, verifiable CI in confidential execution environments.",
+  description: "Portfolio of Ashvinviknes Saravanaperumal, a backend engineer in Dresden. I work with Go, Kubernetes, Python ML and distributed systems, I build observability stacks on OpenTelemetry, Prometheus, Grafana, Loki and Jaeger, and I've built software for telco, EV charging and battery diagnostics. Right now I'm writing my MSc Nanoelectronic Systems thesis at TU Dresden on reproducible, verifiable CI in confidential execution environments.",
   // Hero portrait: a cutout with a transparent background, so it sits on the hero's own ground.
   // photoAvif is the small modern file; photoPath is the PNG older browsers fall back to.
   photoAvif:   "images/user.avif",
