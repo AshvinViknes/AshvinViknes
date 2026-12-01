@@ -4,7 +4,7 @@
 
 # Ashvinviknes Saravanaperumal
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-ashvinviknes.github.io-3B8EFF?style=for-the-badge&logo=github&logoColor=white)](https://ashvinviknes.github.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-ashvinviknes-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashvinviknes/) [![IEEE Xplore](https://img.shields.io/badge/IEEE_Xplore-Publication-00629B?style=for-the-badge&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/abstract/document/10245099) ![Followers](https://img.shields.io/github/followers/AshvinViknes?style=for-the-badge&color=30363d&labelColor=30363d)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ashvinviknes.github.io%2FAshvinViknes-3B8EFF?style=for-the-badge&logo=github&logoColor=white)](https://ashvinviknes.github.io/AshvinViknes/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-ashvinviknes-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashvinviknes/) [![IEEE Xplore](https://img.shields.io/badge/IEEE_Xplore-Publication-00629B?style=for-the-badge&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/abstract/document/10245099) ![Followers](https://img.shields.io/github/followers/AshvinViknes?style=for-the-badge&color=30363d&labelColor=30363d)
 
 </div>
 
@@ -33,11 +33,30 @@ from the first span to a dashboard that is generated rather than clicked togethe
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=go,python,java,kotlin,ts,nextjs,react,tailwind&perline=8" alt="Go, Python, Java, Kotlin, TypeScript, Next.js, React, Tailwind" />
+<sub><b>LANGUAGES & FRONTEND</b></sub><br/>
+<img src="https://skillicons.dev/icons?i=go,python,java,kotlin,ts,js,nextjs,react,tailwind&perline=9" alt="Go, Python, Java, Kotlin, TypeScript, JavaScript, Next.js, React, Tailwind" />
 
-<img src="https://skillicons.dev/icons?i=kubernetes,docker,terraform,aws,githubactions,nginx,linux,git&perline=8" alt="Kubernetes, Docker, Terraform, AWS, GitHub Actions, nginx, Linux, Git" />
+<sub><b>PLATFORM & DELIVERY</b></sub><br/>
+<img src="https://skillicons.dev/icons?i=kubernetes,docker,terraform,aws,githubactions,nginx,linux,git,bash&perline=9" alt="Kubernetes, Docker, Terraform, AWS, GitHub Actions, nginx, Linux, Git, Bash" /><br/>
+<img src="https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white" alt="Helm" />
+<img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white" alt="Argo CD" />
+<img src="https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white" alt="Keycloak" />
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
 
-<img src="https://skillicons.dev/icons?i=grafana,prometheus,postgres,mongodb,redis,kafka,pytorch,bash&perline=8" alt="Grafana, Prometheus, PostgreSQL, MongoDB, Redis, Kafka, PyTorch, Bash" />
+<sub><b>OBSERVABILITY</b></sub><br/>
+<img src="https://skillicons.dev/icons?i=grafana,prometheus&perline=9" alt="Grafana, Prometheus" /><br/>
+<img src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
+<img src="https://img.shields.io/badge/Grafana_Alloy-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana Alloy" />
+<img src="https://img.shields.io/badge/Loki-F5A800?style=flat-square&logo=grafana&logoColor=white" alt="Loki" />
+<img src="https://img.shields.io/badge/Jaeger-60D0E4?style=flat-square&logo=jaeger&logoColor=black" alt="Jaeger" />
+<img src="https://img.shields.io/badge/Pyroscope-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Pyroscope" />
+<img src="https://img.shields.io/badge/Alertmanager-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Alertmanager" />
+<img src="https://img.shields.io/badge/Faro_RUM-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana Faro" />
+
+<sub><b>DATA & ML</b></sub><br/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,kafka,pytorch,sklearn&perline=9" alt="PostgreSQL, MongoDB, Redis, Kafka, PyTorch, scikit-learn" /><br/>
+<img src="https://img.shields.io/badge/InfluxDB-22ADF6?style=flat-square&logo=influxdb&logoColor=white" alt="InfluxDB" />
+<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
 
 </div>
 
@@ -141,28 +160,12 @@ lines. Panels say *no telemetry* rather than drawing a healthy zero.
 
 ---
 
-## Public work
-
-| Project | What it is | |
-|---|---|---|
-| [**kubernetes-secret-vault**](https://github.com/AshvinViknes/kubernetes-secret-vault) | Go tool securing secrets in Kubernetes clusters over a REST API | ![Stars](https://img.shields.io/github/stars/AshvinViknes/kubernetes-secret-vault?style=flat-square&color=3B8EFF) |
-| [**wsn-ml-pipeline-model**](https://github.com/AshvinViknes/wsn-ml-pipeline-model) | Reproducible ML pipeline for wireless-sensor networks: 1D-CNN and ResNet1D | ![Stars](https://img.shields.io/github/stars/AshvinViknes/wsn-ml-pipeline-model?style=flat-square&color=3B8EFF) |
-| [**dl-generalization-loss-landscape**](https://github.com/AshvinViknes/dl-generalization-loss-landscape) | How loss-landscape sharpness relates to generalization under label noise | ![Stars](https://img.shields.io/github/stars/AshvinViknes/dl-generalization-loss-landscape?style=flat-square&color=3B8EFF) |
-| [**key-cloak-poc**](https://github.com/AshvinViknes/key-cloak-poc) | Keycloak OIDC integration in Go | ![Stars](https://img.shields.io/github/stars/AshvinViknes/key-cloak-poc?style=flat-square&color=3B8EFF) |
-| [**custom-log**](https://github.com/AshvinViknes/custom-log) | Structured logging for Go services | ![Stars](https://img.shields.io/github/stars/AshvinViknes/custom-log?style=flat-square&color=3B8EFF) |
-| [**AshvinViknes.github.io**](https://github.com/AshvinViknes/AshvinViknes.github.io) | My portfolio, hand-built, no framework | ![Stars](https://img.shields.io/github/stars/AshvinViknes/AshvinViknes.github.io?style=flat-square&color=3B8EFF) |
-
-A few of the bigger ones — the contract platform, SentinelForge and the thesis — are in private
-repos while they're in progress. Happy to walk through any of them.
-
----
-
 <div align="center">
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=AshvinViknes&theme=transparent&hide_border=true&ring=3B8EFF&fire=3B8EFF&currStreakLabel=3B8EFF" alt="Contribution streak" />
 
 <br/><br/>
 
-**[ashvinviknes.github.io](https://ashvinviknes.github.io/)** · Dresden, Germany
+**[ashvinviknes.github.io/AshvinViknes](https://ashvinviknes.github.io/AshvinViknes/)** · Dresden, Germany
 
 </div>
