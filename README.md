@@ -161,10 +161,6 @@ repos while they're in progress. Happy to walk through any of them.
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=AshvinViknes&theme=transparent&hide_border=true&ring=3B8EFF&fire=3B8EFF&currStreakLabel=3B8EFF" alt="Contribution streak" />
 
-<br/>
-
-<img src="https://ghchart.rshah.org/3b8eff/AshvinViknes" alt="Contribution chart for AshvinViknes" width="760" />
-
 <br/><br/>
 
 **[ashvinviknes.github.io](https://ashvinviknes.github.io/)** · Dresden, Germany
