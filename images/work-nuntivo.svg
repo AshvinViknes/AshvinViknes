@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="ui-monospace,Menlo,monospace">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#18191b"/><stop offset=".6" stop-color="#1f2124"/><stop offset="1" stop-color="#2a2c30"/>
+    </linearGradient>
+    <linearGradient id="nd" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b8eff" stop-opacity=".28"/><stop offset="1" stop-color="#3b8eff" stop-opacity=".10"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <!-- ways in -->
+  <g stroke="#eff0f1" stroke-width="2.5" fill="url(#nd)">
+    <rect x="48" y="96"  width="150" height="54" rx="12"/>
+    <rect x="48" y="186" width="150" height="54" rx="12"/>
+    <rect x="48" y="276" width="150" height="54" rx="12"/>
+  </g>
+  <text x="72" y="130" fill="#fff" font-size="20">http</text>
+  <text x="72" y="220" fill="#fff" font-size="20">grpc</text>
+  <text x="72" y="310" fill="#fff" font-size="20">kafka</text>
+  <!-- dispatcher -->
+  <rect x="290" y="150" width="210" height="126" rx="16" fill="rgba(56,198,255,.16)" stroke="#3b8eff" stroke-width="3"/>
+  <text x="318" y="196" fill="#fff" font-size="20">dispatcher</text>
+  <text x="318" y="226" fill="#9c9ea3" font-size="15">queue · workers</text>
+  <text x="318" y="252" fill="#9c9ea3" font-size="15">retry w/ backoff</text>
+  <!-- ways out -->
+  <g stroke="#eff0f1" stroke-width="2.5" fill="url(#nd)">
+    <rect x="592" y="66"  width="164" height="50" rx="12"/>
+    <rect x="592" y="146" width="164" height="50" rx="12"/>
+    <rect x="592" y="226" width="164" height="50" rx="12"/>
+    <rect x="592" y="306" width="164" height="50" rx="12"/>
+  </g>
+  <text x="614" y="98"  fill="#fff" font-size="18">whatsapp</text>
+  <text x="614" y="178" fill="#fff" font-size="18">email</text>
+  <text x="614" y="258" fill="#fff" font-size="18">slack</text>
+  <text x="614" y="338" fill="#fff" font-size="18">webhook</text>
+  <!-- links -->
+  <g stroke="#6b6d72" stroke-width="2.5" fill="none">
+    <path d="M198 123 C244 123 244 190 290 190"/>
+    <path d="M198 213 H290"/>
+    <path d="M198 303 C244 303 244 236 290 236"/>
+    <path d="M500 190 C546 190 546 91 592 91"/>
+    <path d="M500 205 C546 205 546 171 592 171"/>
+    <path d="M500 221 C546 221 546 251 592 251"/>
+    <path d="M500 236 C546 236 546 331 592 331"/>
+  </g>
+  <g fill="#3b8eff"><circle cx="290" cy="190" r="5"/><circle cx="290" cy="213" r="5"/><circle cx="290" cy="236" r="5"/>
+    <circle cx="592" cy="91" r="5"/><circle cx="592" cy="171" r="5"/><circle cx="592" cy="251" r="5"/><circle cx="592" cy="331" r="5"/></g>
+  <text x="48" y="412" fill="#8cbcff" font-size="19">$ POST /v1/notifications  → 202 queued</text>
+</svg>
