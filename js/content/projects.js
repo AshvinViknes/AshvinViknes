@@ -47,12 +47,21 @@ CONTENT.projects = {
     },
     {
       image:    "images/work-contract.svg",
-      imageAlt: "Covenza: organization role hierarchy feeding a signed contract",
+      imageAlt: "Clausyn: organization role hierarchy feeding a signed contract",
       tag:      "Go · Next.js · PostgreSQL · Observability",
-      title:    "Covenza",
+      title:    "Clausyn",
       desc:     "A multi-tenant contract-lifecycle platform where each organization shapes its own role hierarchy. The Go API has a permission-based RBAC engine and JWT refresh rotation, with Keycloak handling OIDC sign-in. A durable Postgres-backed job queue is woken by commit notifications, Redis holds cluster-wide state, and ClamAV scans every upload. The front end is Next.js 16, all behind nginx on Docker Compose. It carries a full observability stack: OpenTelemetry through Grafana Alloy into Prometheus, Loki, Jaeger and Pyroscope, with the Grafana dashboards generated as committed JSON and checked in CI.",
       link:     null,
       note:     "Private repo · walkthrough on request",
+    },
+    {
+      image:    "images/work-nuntivo.svg",
+      imageAlt: "Nuntivo: HTTP, gRPC and Kafka feeding one dispatcher that delivers to WhatsApp, email, Slack and webhooks",
+      tag:      "Go · gRPC · Kafka · OpenTelemetry",
+      title:    "Nuntivo",
+      desc:     "A notification service in Go that I'm building now. Other services hand it a notification over HTTP, gRPC or Kafka, and one dispatcher delivers it through WhatsApp, email, Slack or a signed outbound webhook. Each recipient is delivered and retried on its own, transient failures back off exponentially, and permanent ones are never retried. Kafka offsets are committed only after a message is queued, and shutdown drains the queue before the process exits. Next step: a hosted multi-tenant service with a Postgres outbox in front of Kafka.",
+      link:     null,
+      note:     "In active development · private repo",
     },
     {
       image:    "images/work-coxbit.svg",
